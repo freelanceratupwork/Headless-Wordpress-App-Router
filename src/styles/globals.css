@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --yellow: 50, 91%, 54%;
+    --orange: 13, 97%, 47%;
+    --lightborder: 0, 0%, 84%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground p-0 m-0;
+  }
+  h1,
+  .h1 {
+    @apply text-[32px] leading-[38px] sm:text-[32px] sm:leading-[38px] md:text-[34px] md:leading-[40px] lg:text-[43px] lg:leading-[63px] xl:text-[53px] xl:leading-[73px] 2xl:text-[63px] 2xl:leading-[83px];
+  }
+  h2,
+  .h2 {
+    @apply text-[27px] leading-[32px] sm:text-[27px] sm:leading-[32px] md:text-[28px] md:leading-[34px] lg:text-[30px] lg:leading-[36px] xl:text-[32px] xl:leading-[38px] 2xl:text-[32px] 2xl:leading-[38px];
+  }
+  h3,
+  .h3 {
+    @apply text-[25px] leading-[30px] sm:text-[25px] sm:leading-[30px] md:text-[25px] md:leading-[30px] lg:text-[27px] lg:leading-[32px] xl:text-[28px] xl:leading-[34px] 2xl:text-[28px] 2xl:leading-[34px];
+  }
+  h4,
+  .h4 {
+    @apply text-[22px] leading-[27px] sm:text-[22px] sm:leading-[27px] md:text-[23px] md:leading-[27px] lg:text-[23px] lg:leading-[28px] xl:text-[24px] xl:leading-[29px] 2xl:text-[24px] 2xl:leading-[29px];
+  }
+  h5,
+  .h5 {
+    @apply text-[20px] leading-[24px] sm:text-[20px] sm:leading-[24px] md:text-[20px] md:leading-[24px] lg:text-[20px] lg:leading-[24px] xl:text-[20px] xl:leading-[24px] 2xl:text-[20px] 2xl:leading-[24px];
+  }
+  h6,
+  .h6 {
+    @apply text-[16px] leading-[20px] sm:text-[16px] sm:leading-[20px] md:text-[16px] md:leading-[20px] lg:text-[16px] lg:leading-[20px] xl:text-[16px] xl:leading-[20px] 2xl:text-[16px] 2xl:leading-[20px];
+  }
+  p,
+  .p {
+    @apply text-[16px] leading-[20px];
+  }
+
+}
+
+/* ------------------------------------------------------------ */
+/* Scroll Bar */
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: hsl(var(--orange)) hsl(var(--lightborder));
+}
+
+/* Chrome, Edge, and Safari */
+*::-webkit-scrollbar {
+  width: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: hsl(var(--lightborder));
+  border-radius: 2px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: hsl(var(--orange));
+  border: 1px solid hsl(var(--lightborder));
+}
+
+/* ------------------------------------------------------------ */
+
+
+.thumbnail_image {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 300px;
+  object-fit: cover;
+  object-position: center;
+}
